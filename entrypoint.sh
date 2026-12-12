@@ -23,4 +23,4 @@ module.exports = config;
 EOF
 
 echo "*** Starting app as user: ${USER_USER} (uid:${USER_UID}/gid:${USER_GID}) ***"
-su -l - "$USER_USER" -c '/usr/bin/node /app/index.js'
+exec su -l - "$USER_USER" -c '/usr/bin/node /app/index.js'
